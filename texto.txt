@@ -1,1 +1,2 @@
 En resumen, Git es una herramienta esencial para cualquier equipo de desarrollo
+mediante el uso de git-add[1] para "agregar" incrementalmente los cambios al índice
