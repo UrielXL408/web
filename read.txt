@@ -1,2 +1,3 @@
 Git es un sistema de control de versiones de código fuente.
 utilizando git-rm[1] para eliminar archivos del árbol de trabajo y del índice
+al enumerar los archivos como argumentos del commitcomando
